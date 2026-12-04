@@ -1,10 +1,4 @@
-# ============================================================
-# PBL STATISTIKA - ANALISIS FINAL (56 RESPONDEN)
-# Topik: Intensitas Penggunaan Media Sosial dan Konsentrasi Belajar
-# Populasi sasaran: Mahasiswa UNTIRTA
-# Catatan: gunakan hanya jika seluruh responden benar mahasiswa aktif UNTIRTA.
-# Data: data_bersih_media_sosial.csv
-# ============================================================
+#  Analisis Penggunaan Media Sosial Tiktok terhadap Konsentrasi Belajar Mahasiswa UNTIRTA
 
 # 1. Instalasi paket (hanya jika belum tersedia)
 packages <- c("tidyverse", "psych", "car", "lmtest", "sandwich")
@@ -19,16 +13,13 @@ library(lmtest)
 library(sandwich)
 
 # 3. Impor data
-# Pilih file data_bersih_media_sosial.csv saat jendela file muncul.
 data <- read.csv(file.choose(), stringsAsFactors = FALSE, check.names = FALSE)
 
-# Pastikan jumlah baris/kolom, nama kolom, dan data kosong
 cat("Jumlah responden:", nrow(data), "\n")
 cat("Jumlah kolom:", ncol(data), "\n")
 cat("Jumlah data kosong:", sum(is.na(data)), "\n")
 cat("Duplikat baris identik:", sum(duplicated(data)), "\n")
 
-# 4. Pastikan kolom item berupa numerik dan rentang skala 1-5
 item_x1 <- c("x1_durasi_1", "x1_durasi_2")
 item_x2 <- c("x2_frekuensi_1", "x2_frekuensi_2")
 item_x3 <- c("x3_notifikasi_1", "x3_notifikasi_2", "x3_notifikasi_3")
