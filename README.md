@@ -1,4 +1,4 @@
-# Analisis Penggunaan Media Sosial terhadap Konsentrasi Belajar Mahasiswa UNTIRTA
+# Analisis Penggunaan Media Sosial Tiktok terhadap Konsentrasi Belajar Mahasiswa UNTIRTA
 
 ## Deskripsi Penelitian
 
