@@ -1,0 +1,57 @@
+"prodi","jenis_kelamin","angkatan","x1_durasi_1","x1_durasi_2","x2_frekuensi_1","x2_frekuensi_2","x3_notifikasi_1","x3_notifikasi_2","x3_notifikasi_3","y_konsentrasi_1","y_konsentrasi_2","y_konsentrasi_3","x1_durasi","x2_frekuensi","x3_notifikasi","y_konsentrasi"
+"Informatika","Laki - laki",2026,4,4,4,4,4,4,3,4,3,4,4,4,3.66666666666667,3.66666666666667
+"Informatika","Laki - laki",2026,4,3,4,2,4,2,3,4,4,4,3.5,3,3,4
+"Informatika","Laki - laki",2026,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+"Informatika","Laki - laki",2026,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+"Informatika","Laki - laki",2024,4,3,4,4,3,3,4,4,5,5,3.5,4,3.33333333333333,4.66666666666667
+"Statistika","Laki - laki",2025,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+"Teknik Mesin","Laki - laki",2024,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+"Informatika","Laki - laki",2026,4,4,4,5,3,4,3,4,4,4,4,4.5,3.33333333333333,4
+"Teknik Metalurgi","Perempuan",2026,5,5,5,5,4,4,4,3,3,3,5,5,4,3
+"Informatika","Laki - laki",2026,5,5,5,5,5,5,3,5,5,5,5,5,4.33333333333333,5
+"Teknik Mesin","Laki - laki",2025,5,5,5,5,5,1,1,5,5,5,5,5,2.33333333333333,5
+"Teknik Industri","Perempuan",2026,5,5,5,5,3,3,3,4,3,4,5,5,3,3.66666666666667
+"Teknik Elektro","Perempuan",2026,3,3,4,4,4,3,2,3,3,3,3,4,3,3
+"Teknik Elektro","Laki - laki",2023,3,5,5,5,4,4,5,5,5,5,4,5,4.33333333333333,5
+"Teknik Industri","Perempuan",2026,4,4,4,3,3,3,3,3,3,3,4,3.5,3,3
+"Teknik Kimia","Laki - laki",2026,4,5,4,5,5,4,4,5,5,5,4.5,4.5,4.33333333333333,5
+"Informatika","Perempuan",2026,4,4,4,4,1,1,1,3,3,3,4,4,1,3
+"Informatika","Laki - laki",2026,3,4,5,5,4,2,3,4,5,4,3.5,5,3,4.33333333333333
+"Teknik Kimia","Perempuan",2026,4,4,5,4,5,4,5,3,3,3,4,4.5,4.66666666666667,3
+"Informatika","Laki - laki",2026,5,5,5,5,5,4,2,1,1,1,5,5,3.66666666666667,1
+"Informatika","Laki - laki",2026,4,3,4,4,4,4,4,4,4,5,3.5,4,4,4.33333333333333
+"Teknik Industri","Laki - laki",2022,4,1,4,4,1,3,4,1,3,2,2.5,4,2.66666666666667,2
+"Teknik Kimia","Perempuan",2026,5,5,5,5,5,5,5,3,2,2,5,5,5,2.33333333333333
+"Teknik Elektro","Laki - laki",2026,4,4,5,5,5,5,5,4,3,4,4,5,5,3.66666666666667
+"Teknik Metalurgi","Laki - laki",2026,5,5,5,4,5,5,4,5,5,5,5,4.5,4.66666666666667,5
+"Teknik Sipil","Perempuan",2024,2,2,3,2,3,2,4,4,4,2,2,2.5,3,3.33333333333333
+"Informatika","Laki - laki",2026,5,5,5,5,5,5,5,5,3,3,5,5,5,3.66666666666667
+"Teknik Kimia","Perempuan",2026,5,5,5,5,5,5,5,5,4,4,5,5,5,4.33333333333333
+"Informatika","Laki - laki",2026,5,5,5,5,3,3,3,5,5,5,5,5,3,5
+"Teknik Kimia","Perempuan",2026,2,3,1,1,1,3,1,4,3,3,2.5,1,1.66666666666667,3.33333333333333
+"Teknik Kimia","Perempuan",2026,5,5,5,5,3,3,3,3,2,3,5,5,3,2.66666666666667
+"Teknik Sipil","Perempuan",2026,4,4,4,3,4,3,2,3,4,4,4,3.5,3,3.66666666666667
+"Informatika","Laki - laki",2026,4,4,4,4,4,4,4,3,4,4,4,4,4,3.66666666666667
+"Informatika","Perempuan",2026,5,5,5,5,3,3,3,4,4,3,5,5,3,3.66666666666667
+"Informatika","Perempuan",2026,5,5,5,4,5,5,3,3,2,3,5,4.5,4.33333333333333,2.66666666666667
+"Informatika","Perempuan",2026,5,5,5,5,5,5,5,1,1,2,5,5,5,1.33333333333333
+"Informatika","Laki - laki",2026,3,3,3,3,3,3,3,3,3,3,3,3,3,3
+"Teknik Metalurgi","Perempuan",2026,4,4,4,4,3,3,3,4,4,4,4,4,3,4
+"Informatika","Laki - laki",2026,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+"Teknik Sipil","Laki - laki",2026,5,5,5,5,5,3,4,4,4,4,5,5,4,4
+"Teknik Mesin","Perempuan",2024,2,3,2,2,2,3,2,3,4,3,2.5,2,2.33333333333333,3.33333333333333
+"Teknik Industri","Perempuan",2022,2,2,2,2,3,2,2,5,4,3,2,2,2.33333333333333,4
+"Teknik Elektro","Laki - laki",2022,5,5,5,5,5,5,5,5,5,5,5,5,5,5
+"Teknik Metalurgi","Laki - laki",2025,2,2,2,2,2,2,2,2,2,2,2,2,2,2
+"Statistika","Perempuan",2025,3,3,3,3,3,3,3,4,5,5,3,3,3,4.66666666666667
+"Informatika","Laki - laki",2026,1,1,1,1,1,1,1,5,5,5,1,1,1,5
+"Teknik Sipil","Perempuan",2024,4,4,4,4,4,4,4,4,4,4,4,4,4,4
+"Teknik Elektro","Laki - laki",2023,5,5,5,4,4,3,3,3,2,2,5,4.5,3.33333333333333,2.33333333333333
+"Teknik Metalurgi","Laki - laki",2023,1,5,1,5,1,5,1,5,1,5,3,3,2.33333333333333,3.66666666666667
+"Teknik Kimia","Perempuan",2026,1,5,2,4,3,4,2,5,1,3,3,3,3,3
+"Informatika","Laki - laki",2022,1,1,1,1,1,1,1,5,5,5,1,1,1,5
+"Teknik Sipil","Perempuan",2026,5,5,5,5,3,2,3,3,2,4,5,5,2.66666666666667,3
+"Informatika","Laki - laki",2026,4,4,4,3,5,2,2,4,4,4,4,3.5,3,4
+"Informatika","Laki - laki",2026,3,4,4,4,4,3,3,4,4,4,3.5,4,3.33333333333333,4
+"Informatika","Laki - laki",2026,4,4,4,3,4,2,2,4,4,4,4,3.5,2.66666666666667,4
+"Informatika","Laki - laki",2026,4,4,4,3,4,2,2,4,4,4,4,3.5,2.66666666666667,4
