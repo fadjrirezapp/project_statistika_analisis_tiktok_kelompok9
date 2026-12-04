@@ -1,5 +1,4 @@
-# project_statistika_analisis_tiktok_kelompok9
-# PBL Statistika: Analisis Penggunaan Media Sosial terhadap Konsentrasi Belajar Mahasiswa UNTIRTA
+# Analisis Penggunaan Media Sosial terhadap Konsentrasi Belajar Mahasiswa UNTIRTA
 
 ## Deskripsi Penelitian
 
