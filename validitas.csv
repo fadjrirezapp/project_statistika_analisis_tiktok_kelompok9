@@ -1,0 +1,11 @@
+﻿Variabel,Butir,r,p,Keputusan
+X1,X1_1,0.671,1.57e-08,Valid
+X1,X1_2,0.671,1.57e-08,Valid
+X2,X2_1,0.777,2.01e-12,Valid
+X2,X2_2,0.777,2.01e-12,Valid
+X3,X3_1,0.630,1.97e-07,Valid
+X3,X3_2,0.687,5.18e-09,Valid
+X3,X3_3,0.740,7.19e-11,Valid
+Y,Y1,0.741,6.63e-11,Valid
+Y,Y2,0.718,4.54e-10,Valid
+Y,Y3,0.828,3.35e-15,Valid
