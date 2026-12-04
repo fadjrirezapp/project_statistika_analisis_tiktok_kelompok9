@@ -2,16 +2,16 @@
 
 ## Deskripsi Penelitian
 
-Penelitian ini dilakukan untuk menganalisis hubungan antara intensitas penggunaan media sosial dengan tingkat konsentrasi belajar mahasiswa Universitas Sultan Ageng Tirtayasa (UNTIRTA).
+Penelitian ini dilakukan untuk menganalisis hubungan antara intensitas penggunaan Tiktok dengan tingkat konsentrasi belajar mahasiswa Universitas Sultan Ageng Tirtayasa (UNTIRTA).
 
 Penelitian menggunakan pendekatan kuantitatif melalui survei Google Form dengan 56 responden.
 
 ## Tujuan Penelitian
 
 Menganalisis hubungan antara:
-1. Durasi penggunaan media sosial (X1).
-2. Frekuensi penggunaan media sosial (X2).
-3. Gangguan notifikasi media sosial (X3).
+1. Durasi penggunaan Tiktok (X1).
+2. Frekuensi penggunaan Tiktok (X2).
+3. Gangguan notifikasi Tiktok (X3).
 4. Tingkat konsentrasi belajar (Y).
 
 ## Metodologi
@@ -33,7 +33,7 @@ Menganalisis hubungan antara:
 
 ## Hasil Penelitian
 
-Hasil regresi pada 56 responden menunjukkan bahwa durasi penggunaan media sosial, frekuensi penggunaan media sosial, dan gangguan notifikasi belum memiliki hubungan yang signifikan secara statistik dengan tingkat konsentrasi belajar pada taraf signifikansi 5%.
+Hasil regresi pada 56 responden menunjukkan bahwa durasi penggunaan Tiktok, frekuensi penggunaan Tiktok, dan gangguan notifikasi belum memiliki hubungan yang signifikan secara statistik dengan tingkat konsentrasi belajar pada taraf signifikansi 5%.
 
 ## Software dan Package
 
